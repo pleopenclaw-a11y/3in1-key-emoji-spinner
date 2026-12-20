@@ -1,11 +1,12 @@
 {
-  "name": "KeyKES — Private Text Utility",
-  "short_name": "KeyKES",
+  "name": "Keykes — Private Text Utility",
+  "version": "3.0.0",
+  "short_name": "Keykes",
   "description": "เครื่องมือเข้ารหัส/ถอดรหัสข้อความ 3 โหมดในหนึ่งเดียว!",
   "start_url": ".",
   "display": "standalone",
-  "background_color": "#0a0e14",
-  "theme_color": "#0a0e14",
+  "background_color": "#eff4ef",
+  "theme_color": "#eff4ef",
   "orientation": "portrait-primary",
   "icons": [
     {

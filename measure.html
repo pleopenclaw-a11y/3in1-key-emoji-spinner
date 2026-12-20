@@ -1,0 +1,12 @@
+<!doctype html><meta charset="utf-8"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' https://www.googletagmanager.com; connect-src https://*.google-analytics.com https://*.analytics.google.com; img-src https://*.google-analytics.com"><script>
+if(parent!==window && ['keykes.com','www.keykes.com'].includes(location.hostname)){
+ let loaded=false;window.dataLayer=[];function gtag(){dataLayer.push(arguments)}
+ addEventListener('message',e=>{
+ if(e.source!==parent||e.origin!==location.origin)return;
+ const {name,client}=e.data||{};if(!['page_view','kk_convert_key','kk_convert_emoji','kk_convert_spinner','kk_copy','kk_support'].includes(name)||!/^[a-f0-9-]{36}$/.test(client))return;
+ if(!loaded){loaded=true;const s=document.createElement('script');s.src='https://www.googletagmanager.com/gtag/js?id=G-KZ1W13YWND';document.head.append(s);
+ gtag('consent','default',{analytics_storage:'granted',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
+ gtag('js',new Date());gtag('config','G-KZ1W13YWND',{client_id:client,send_page_view:false,page_location:location.origin+'/',page_title:'Keykes',allow_google_signals:false,allow_ad_personalization_signals:false});}
+ gtag('event',name);
+ });parent.postMessage('kk_ready',location.origin);
+}</script>
